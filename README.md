@@ -25,9 +25,13 @@ To make the normalization steps directly inspectable inside the database, interm
 * **`OrderDetails`** — Connects orders to specific menu items and quantities.
 * **`Payment`** — Records payment entries linked to customer orders.
 
-## Entity-Relationship Diagram
+## Entity-Relationship Diagrams
 
-![FoodServiceDB Entity-Relationship Diagram](diagrams/erd.png)
+### Chen Notation
+![FoodServiceDB Chen ERD](diagrams/erd-chen.png)
+
+### Crow's Foot Notation
+![FoodServiceDB Crow's Foot ERD](diagrams/erd-crows-foot.png)
 
 ## Repository Structure
 
@@ -39,7 +43,8 @@ food-service-db/
 │   ├── 02_sample_data.sql     # Synthetic sample rows for testing
 │   └── 03_reports.sql         # Relational queries and summary reports
 └── diagrams/
-    └── erd.png                # ERD exported from Draw.io
+    └── erd-crows-foot.png               
+	erd-chen.png
 ```
 
 ## Core SQL Concepts Applied
