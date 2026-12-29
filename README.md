@@ -68,7 +68,3 @@ food-service-db/
 * Stress-test query performance and indexing on larger synthetic datasets using execution plans.
 * Pair the database with a companion **Cisco Packet Tracer** branch network design (separate POS/staff and guest Wi-Fi VLANs) plus a troubleshooting guide.
 
-## Author
-
-**Jett Termulo**
-BS Information Technology (2nd Year) — Pamantasan ng Lungsod ng Valenzuela
